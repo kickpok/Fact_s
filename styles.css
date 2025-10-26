@@ -1,0 +1,107 @@
+
+.she1{
+    background: url("images/she/imgHer1.jpg") center/cover no-repeat;
+    width: 400px;
+    box-shadow: 5px 5px 10px rgba(181, 49, 207, 0.6);
+
+}
+
+.she1 img{
+    width:400px;
+    transition: all 0.5s ease-in-out;
+    opacity: 100%;
+
+}
+.me1{
+    background: url("images/he/imgMe1.jpg") center/cover no-repeat;
+    width:400px;
+    box-shadow: 5px 5px 10px rgba(0,150,225,0.6);
+}
+
+.me1 img{
+    width: 400px;
+    transition: all 0.5s ease-in-out;
+    opacity: 100%;
+}
+
+/* ............................................. */
+.she3{
+    background: url("images/she/imgHer3.jpg") center/cover no-repeat;
+    width: 400px;
+    box-shadow: 5px 5px 10px rgba(181, 49, 207, 0.6);
+}
+
+.she3 img{
+    width:400px;
+    transition: all 0.5s ease-in-out;
+    opacity: 100%;
+
+}
+.me3{
+    background: url("images/he/imgMe3.jpg") center/cover no-repeat;
+    width:400px;
+    box-shadow: 5px 5px 10px rgba(0,150,225,0.6);
+}
+
+.me3 img{
+    width: 400px;
+    transition: all 0.5s ease-in-out;
+    opacity: 100%;
+}
+
+/* ............................................. */
+
+.me2{
+    background: url("images/he/imgMe2.jpg") center/cover no-repeat;
+    width: 400px;
+    box-shadow: 5px 5px 10px rgba(0,150,225,0.6);
+}
+
+.me2 img{
+    width:400px;
+    transition: all 0.5s ease-in-out;
+    opacity: 100%;
+
+}
+.she2{
+    background: url("images/she/imgHer2.jpg") center/cover no-repeat;
+    width:400px;
+    box-shadow: 5px 5px 10px rgba(181, 49, 207, 0.6);
+}
+
+.she2 img{
+    width: 400px;
+    transition: all 0.5s ease-in-out;
+    opacity: 100%;
+}
+
+.main1:hover img{
+    opacity:0%;
+}
+.main2:hover img{
+    opacity:0%;
+}
+.main3:hover img{
+    opacity: 0%;
+}
+div{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-left:auto;
+    margin-right: auto;
+    width:1000px;
+    text-align: center;
+    margin-top:25px;
+    border-radius: 50px;;
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20250205/pngtree-soft-pastel-floral-design-light-blue-background-image_16896113.jpg);
+    box-shadow: 2px 2px 5px pink;
+}
+.main{
+    
+    display: block;
+}
+body{
+    background-image: url(https://us.123rf.com/450wm/sanek13744/sanek137441712/sanek13744171200328/91758518-smile-with-tongue-seamless-pattern-background-business-flat-vector-illustration-hand-drawn-face.jpg?ver=6);
+    
+}
